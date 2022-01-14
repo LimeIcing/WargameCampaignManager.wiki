@@ -11,7 +11,7 @@ Data for a campaign is to be saved/loaded as a .csv file, while save-games are k
 Choose-your-own-adventure style. Has predetermined events, encounters and possibilities for the end story, which are prewritten.
 #### Endless
 Pick an enemy (or multiple), set campaign parameters, write a little flavour text, and start killing.
-### MVP (0.1)
+## MVP (0.1)
 * As a user, I want to be able to create a cinematic campaign.
 * As a user, I want to be able to play a cinematic campaign.
   * Must be able to load from a CSV file.
