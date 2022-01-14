@@ -7,9 +7,9 @@ The purpose is to be able to both create new narrative campaigns and update them
 ### Data management
 Data for a campaign is to be saved/loaded as a .csv file, while save-games are kept as .json.
 ### Game types
-### Cinematic
+#### Cinematic
 Choose-your-own-adventure style. Has predetermined events, encounters and possibilities for the end story, which are prewritten.
-### Endless
+#### Endless
 Pick an enemy (or multiple), set campaign parameters, write a little flavour text, and start killing.
 ### MVP (0.1)
 * As a user, I want to be able to create a cinematic campaign.
